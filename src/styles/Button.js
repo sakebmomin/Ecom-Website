@@ -3,7 +3,7 @@ import styled from "styled-components";
 export const Button = styled.button`
   text-decoration: none;
   max-width: auto;
-  background-color: rgb(98 84 243);
+  background-color: green;
   color: rgb(255 255 255);
   padding: 1.4rem 2.4rem;
   border: none;
@@ -21,6 +21,7 @@ export const Button = styled.button`
     box-shadow: ${({ theme }) => theme.colors.shadowSupport};
     transform: scale(0.96);
   }
+  
 
   a {
     text-decoration: none;

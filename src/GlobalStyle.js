@@ -85,7 +85,7 @@ li {
 ${"" /* resuable code section  */}
 
 .container {
-  max-width: 120rem;
+  max-width: 150rem;
   margin: 0 auto;
 }
 
@@ -147,7 +147,7 @@ input, textarea{
     input[type="submit"]{
     max-width: 16rem;
     margin-top: 2rem;
-    background-color: ${({ theme }) => theme.colors.btn};
+    background-color: green;
     color: ${({ theme }) => theme.colors.white};
     padding: 1.4rem 2.2rem;
     border-style: solid;
@@ -155,7 +155,10 @@ input, textarea{
     text-transform: uppercase;
     font-size: 1.8rem;
     cursor: pointer;
+    
     }
+
+    
 
 @media (max-width: ${({ theme }) => theme.media.tab}) {
     .container {
